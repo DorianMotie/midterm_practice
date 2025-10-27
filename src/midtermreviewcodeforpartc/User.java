@@ -8,6 +8,7 @@ package midtermreviewcodeforpartc;
 /**
  * A class that models a User for Uno Online.
  * The user has a name and a password.
+ * editor:Dorian
  * @author dancye, 2019
  */
 public class User 
