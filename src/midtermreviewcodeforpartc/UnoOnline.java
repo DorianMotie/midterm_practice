@@ -46,8 +46,8 @@ public class UnoOnline
         String password="";
         while(!validPassword)
         {
-            System.out.println("Passwords must have at least 8 characters");
-            System.out.println("Passwords must have at least one special character");
+            System.out.println("Passwords must have at least 8 characters!!!");
+            System.out.println("Passwords must have at least one special character!!!");
             System.out.println("Please enter your desired password:"); 
             
             password = sc.nextLine();
